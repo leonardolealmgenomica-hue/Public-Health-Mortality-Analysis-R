@@ -1,0 +1,27 @@
+# R metadata
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Rapp.history
+
+# Temporary files
+*.RDataTmp
+__pycache__/
+
+# Output files
+*.docx
+*.pdf
+*.txt
+# Keeping CSV if it's the primary public dataset
+# mortalidad_jalisco_2022.csv
+
+# Results and figures
+*.tiff
+*.jpg
+*.jpeg
+# Keeping .png for README
+
+# OS files
+.DS_Store
+Thumbs.db
